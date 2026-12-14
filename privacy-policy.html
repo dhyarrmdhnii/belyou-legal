@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — Belyou</title>
+  <meta name="description" content="Kebijakan Privasi resmi aplikasi Android Belyou (com.belyou.app) — Diri Terawat, Bumi Terjaga." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-top: #fff8fa;
+      --bg-bottom: #ffeaf1;
+      --surface: #ffffff;
+      --border: #f6c8d9;
+      --pink: #f5809d;
+      --pink-dark: #c93b6b;
+      --pink-soft: #fde8f0;
+      --green: #16a34a;
+      --green-soft: #dcf2d5;
+      --ink: #1a1c1d;
+      --body: #544249;
+      --muted: #87717a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(155deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--body);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 20px;
+    }
+    .brand-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--pink), var(--green));
+    }
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--body);
+      border: 1.5px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-links a.active,
+    .nav-links a:hover {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+    .hero {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(245, 128, 157, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--pink-soft);
+      color: var(--pink-dark);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: var(--ink);
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(245, 128, 157, 0.05);
+    }
+    h2 {
+      color: var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h3 {
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+    p {
+      font-size: 14.5px;
+      margin-bottom: 10px;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      list-style: none;
+      margin: 8px 0 12px 4px;
+    }
+    ul li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14.5px;
+      margin-bottom: 6px;
+    }
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--pink);
+      font-weight: 800;
+    }
+    .cta-box {
+      background: #f0fdf4;
+      border: 1.5px solid #86efac;
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-top: 14px;
+      font-size: 14px;
+    }
+    .cta-box a {
+      color: #166534;
+      font-weight: 700;
+    }
+    .closing {
+      background: var(--ink);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 24px 26px;
+      margin-top: 20px;
+    }
+    .closing h2 {
+      color: #ffd8e7;
+      margin-bottom: 6px;
+    }
+    .closing p {
+      color: #f3e8ec;
+    }
+    a { color: var(--pink-dark); }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar" aria-label="Navigasi dokumen Belyou">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Belyou</span>
+      </a>
+      <div class="nav-links">
+        <a href="privacy-policy.html" class="active">Kebijakan Privasi</a>
+        <a href="delete-account.html">Hapus Akun</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <span class="badge">Dokumen Resmi · com.belyou.app</span>
+      <h1>Kebijakan Privasi Belyou</h1>
+      <p class="meta">Tanggal diperbarui: 12 Desember 2026 &nbsp;•&nbsp; Aplikasi Android: <strong>Belyou (Diri Terawat, Bumi Terjaga)</strong></p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Pendahuluan</h2>
+        <p>Selamat datang di Belyou!</p>
+        <p>Belyou merupakan aplikasi yang menyediakan berbagai fitur dan layanan untuk membantu memenuhi kebutuhan pengguna. Kami menghargai privasi setiap pengguna dan berkomitmen untuk menjaga serta melindungi informasi pribadi yang diberikan saat menggunakan aplikasi Belyou.</p>
+        <p>Kebijakan Privasi ini menjelaskan jenis informasi yang kami kumpulkan, bagaimana informasi tersebut digunakan, disimpan, dilindungi, serta hak-hak pengguna terkait data pribadi mereka.</p>
+        <p>Dengan menggunakan aplikasi Belyou, pengguna dianggap telah membaca dan memahami Kebijakan Privasi ini.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Informasi yang Kami Kumpulkan</h2>
+        <p>Untuk menyediakan dan meningkatkan kualitas layanan, Belyou dapat mengumpulkan beberapa jenis informasi berikut:</p>
+
+        <h3>A. Informasi Pribadi Pengguna</h3>
+        <p>Ketika pengguna melakukan pendaftaran dan menggunakan aplikasi Belyou, kami dapat mengumpulkan informasi pribadi berupa:</p>
+        <ul>
+          <li>Nama lengkap.</li>
+          <li>Alamat email.</li>
+          <li>Nomor telepon atau WhatsApp.</li>
+          <li>Tanggal lahir.</li>
+          <li>Jenis kelamin.</li>
+          <li>Username.</li>
+        </ul>
+        <p>Informasi tersebut digunakan untuk proses pendaftaran, pengelolaan akun, identifikasi pengguna, serta penyediaan layanan aplikasi.</p>
+
+        <h3>B. Informasi Gambar dari Kamera dan Galeri</h3>
+        <p>Belyou menyediakan fitur yang memungkinkan pengguna mengambil gambar secara langsung menggunakan kamera atau memilih gambar yang tersimpan di galeri perangkat.</p>
+        <p>Gambar yang diberikan oleh pengguna dapat digunakan untuk mendukung fitur aplikasi, termasuk fitur yang memanfaatkan teknologi Artificial Intelligence (AI).</p>
+
+        <h3>C. Informasi yang Diproses Menggunakan AI</h3>
+        <p>Belyou memanfaatkan teknologi Artificial Intelligence (AI) untuk mendukung fitur dan layanan tertentu di dalam aplikasi.</p>
+        <p>Informasi atau gambar yang diberikan oleh pengguna dapat diproses menggunakan teknologi AI untuk menghasilkan analisis, informasi, atau rekomendasi sesuai dengan fungsi fitur yang digunakan.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Tujuan Penggunaan Data</h2>
+        <p>Informasi yang dikumpulkan oleh Belyou digunakan untuk beberapa tujuan berikut:</p>
+        <ul>
+          <li>Membuat dan mengelola akun pengguna.</li>
+          <li>Melakukan proses autentikasi dan verifikasi akun.</li>
+          <li>Mengelola dan memperbarui informasi profil pengguna.</li>
+          <li>Menyediakan serta menjalankan fitur-fitur aplikasi (Lemari Digital, Pengingat Kedaluwarsa, Patch Test 48 Jam, dan EcoScan AI).</li>
+          <li>Memproses gambar yang diambil melalui kamera atau dipilih dari galeri.</li>
+          <li>Mendukung penggunaan teknologi AI untuk menghasilkan informasi dan rekomendasi.</li>
+          <li>Meningkatkan kualitas, keamanan, dan kenyamanan penggunaan aplikasi.</li>
+          <li>Menyampaikan informasi penting terkait layanan dan pembaruan aplikasi.</li>
+        </ul>
+        <p>Belyou hanya menggunakan informasi pengguna sesuai dengan tujuan yang relevan dan berdasarkan dasar pemrosesan data pribadi yang berlaku.</p>
+      </section>
+
+      <section class="card">
+        <h2>4. Penggunaan Kamera, Galeri, dan Teknologi AI</h2>
+        <p>Belyou menggunakan akses kamera dan galeri perangkat untuk mendukung fitur aplikasi yang membutuhkan gambar.</p>
+
+        <h3>A. Penggunaan Kamera</h3>
+        <p>Kamera perangkat digunakan untuk memungkinkan pengguna mengambil gambar secara langsung melalui aplikasi. Akses kamera hanya digunakan ketika pengguna memberikan izin dan menjalankan fitur yang membutuhkan kamera.</p>
+
+        <h3>B. Penggunaan Galeri</h3>
+        <p>Galeri perangkat digunakan agar pengguna dapat memilih dan mengunggah gambar yang telah tersimpan di perangkat. Pengguna memiliki kendali untuk menentukan gambar yang ingin dipilih dan digunakan dalam aplikasi.</p>
+
+        <h3>C. Penggunaan Teknologi AI</h3>
+        <p>Belyou memanfaatkan teknologi AI untuk memproses informasi atau gambar yang diberikan pengguna sesuai dengan kebutuhan fitur aplikasi.</p>
+        <p>Hasil pemrosesan AI dapat berupa informasi, analisis, atau rekomendasi. Pengguna perlu memahami bahwa hasil yang dihasilkan oleh teknologi AI dapat memiliki keterbatasan dan tidak selalu sepenuhnya akurat.</p>
+        <p>Gambar atau informasi yang diberikan pengguna hanya boleh digunakan sesuai dengan tujuan fitur yang dijalankan dan ketentuan pemrosesan data yang berlaku.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. Penyimpanan dan Keamanan Data</h2>
+        <p>Belyou berupaya menjaga keamanan informasi pribadi pengguna dengan menerapkan langkah-langkah perlindungan yang sesuai untuk mencegah akses, penggunaan, perubahan, pengungkapan, atau penghapusan data tanpa izin.</p>
+        <p>Informasi pengguna disimpan selama masih diperlukan untuk memenuhi tujuan pengumpulan dan penggunaan data, menyediakan layanan aplikasi, serta memenuhi kewajiban berdasarkan peraturan perundang-undangan yang berlaku.</p>
+        <p>Apabila informasi tidak lagi diperlukan, data akan dihapus atau dimusnahkan sesuai dengan ketentuan dan prosedur pengelolaan data yang berlaku.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Pembagian Informasi kepada Pihak Ketiga</h2>
+        <p>Belyou menghargai privasi pengguna dan tidak menjual informasi pribadi pengguna kepada pihak lain.</p>
+        <p>Namun, dalam menjalankan layanan aplikasi, Belyou dapat melibatkan penyedia layanan pihak ketiga yang mendukung operasional aplikasi, seperti layanan autentikasi dan penyimpanan data (Firebase Authentication &amp; Cloud Firestore) serta pemrosesan teknologi AI.</p>
+        <p>Apabila data pribadi pengguna diproses oleh pihak ketiga, pemrosesan tersebut dilakukan sesuai dengan kebutuhan penyediaan layanan serta ketentuan perlindungan data pribadi yang berlaku.</p>
+        <p>Pihak ketiga yang terlibat diharapkan menjaga keamanan dan kerahasiaan informasi yang diproses sesuai dengan ketentuan yang berlaku.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Hak Pengguna atas Data Pribadi</h2>
+        <p>Belyou menghormati hak setiap pengguna atas informasi pribadi yang diberikan ketika menggunakan aplikasi. Sesuai dengan ketentuan peraturan perundang-undangan yang berlaku, pengguna memiliki hak untuk:</p>
+        <ul>
+          <li>Memperoleh informasi mengenai penggunaan data pribadi.</li>
+          <li>Mengakses dan mengetahui informasi pribadi yang disimpan.</li>
+          <li>Memperbarui atau memperbaiki informasi pribadi yang tidak akurat.</li>
+          <li>Menarik kembali persetujuan terhadap pemrosesan data pribadi.</li>
+          <li>Meminta penghapusan atau pemusnahan data pribadi sesuai dengan ketentuan yang berlaku.</li>
+          <li>Mengajukan keberatan terhadap pemrosesan data pribadi dalam kondisi yang diatur oleh peraturan perundang-undangan.</li>
+          <li>Mengajukan pertanyaan atau keluhan terkait pengelolaan data pribadi.</li>
+        </ul>
+        <div class="cta-box">
+          Ingin menghapus akun dan seluruh data pribadi Anda secara permanen? Lihat panduan lengkapnya di halaman <a href="delete-account.html">Penghapusan Akun &amp; Data Belyou</a>.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>8. Izin Akses Perangkat</h2>
+        <p>Untuk mendukung fungsi dan layanan aplikasi, Belyou dapat meminta izin akses terhadap beberapa fitur perangkat pengguna, meliputi:</p>
+        <h3>A. Kamera</h3>
+        <p>Digunakan untuk mengambil gambar secara langsung melalui aplikasi (misalnya fitur EcoScan AI dan foto produk).</p>
+        <h3>B. Galeri</h3>
+        <p>Digunakan untuk memungkinkan pengguna memilih dan mengunggah gambar yang tersimpan di perangkat.</p>
+        <h3>C. Notifikasi</h3>
+        <p>Digunakan untuk mengirim pengingat lokal jadwal kedaluwarsa produk skincare dan check-in Patch Test 24/48 jam.</p>
+        <p>Pengguna dapat mengatur atau mencabut izin akses melalui pengaturan perangkat masing-masing. Namun, pencabutan izin dapat menyebabkan beberapa fitur yang membutuhkan akses tersebut tidak dapat digunakan secara optimal.</p>
+      </section>
+
+      <section class="card">
+        <h2>9. Privasi Anak</h2>
+        <p>Belyou memperhatikan perlindungan data pribadi pengguna, termasuk anak-anak.</p>
+        <p>Pengumpulan dan pemrosesan data pribadi anak dilakukan dengan memperhatikan ketentuan khusus mengenai perlindungan data pribadi anak, termasuk persyaratan persetujuan orang tua atau wali sesuai dengan peraturan perundang-undangan yang berlaku.</p>
+        <p>Apabila terdapat pertanyaan atau permintaan terkait pengelolaan data pribadi anak, orang tua atau wali dapat menghubungi Belyou melalui alamat email resmi kami.</p>
+      </section>
+
+      <section class="card">
+        <h2>10. Perubahan Kebijakan Privasi</h2>
+        <p>Belyou dapat memperbarui atau mengubah Kebijakan Privasi ini dari waktu ke waktu untuk menyesuaikan perubahan fitur, layanan, teknologi, maupun peraturan perundang-undangan yang berlaku.</p>
+        <p>Setiap perubahan kebijakan akan diinformasikan melalui aplikasi atau media komunikasi resmi Belyou. Pengguna disarankan untuk membaca Kebijakan Privasi ini secara berkala agar mengetahui bagaimana informasi pribadi mereka dikelola dan dilindungi.</p>
+      </section>
+
+      <section class="card">
+        <h2>11. Hubungi Kami</h2>
+        <p>Apabila pengguna memiliki pertanyaan, permintaan, atau keluhan mengenai Kebijakan Privasi maupun pengelolaan data pribadi, pengguna dapat menghubungi kami melalui informasi berikut:</p>
+        <ul>
+          <li><strong>Nama Aplikasi:</strong> Belyou (<code>com.belyou.app</code>)</li>
+          <li><strong>Email Resmi:</strong> <a href="mailto:belyouofficial@gmail.com">belyouofficial@gmail.com</a></li>
+        </ul>
+        <p>Kami akan berupaya memberikan tanggapan terhadap setiap pertanyaan dan permintaan pengguna terkait privasi serta perlindungan data pribadi.</p>
+      </section>
+
+      <section class="card">
+        <h2>12. Persetujuan Pengguna</h2>
+        <p>Dengan menggunakan aplikasi Belyou, pengguna menyatakan telah membaca dan memahami Kebijakan Privasi ini.</p>
+        <p>Penggunaan data pribadi tetap dilakukan berdasarkan dasar pemrosesan yang sah dan persetujuan pengguna apabila memang dipersyaratkan oleh peraturan perundang-undangan.</p>
+      </section>
+
+      <section class="closing">
+        <h2>Terima kasih telah menggunakan Belyou!</h2>
+        <p>Kami berkomitmen untuk terus menjaga kepercayaan dan privasi setiap pengguna. — <em>Diri Terawat, Bumi Terjaga.</em></p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Belyou &middot; <a href="privacy-policy.html">Kebijakan Privasi</a> &middot; <a href="delete-account.html">Hapus Akun</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penghapusan Akun &amp; Data — Belyou</title>
+  <meta name="description" content="Panduan resmi penghapusan akun dan data pribadi secara permanen untuk aplikasi Android Belyou (com.belyou.app)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-top: #fff8fa;
+      --bg-bottom: #ffeaf1;
+      --surface: #ffffff;
+      --border: #f6c8d9;
+      --pink: #f5809d;
+      --pink-dark: #c93b6b;
+      --pink-soft: #fde8f0;
+      --red: #b91c1c;
+      --red-soft: #fde2e2;
+      --green: #16a34a;
+      --ink: #1a1c1d;
+      --body: #544249;
+      --muted: #87717a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(155deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      color: var(--body);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 20px;
+    }
+    .brand-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--pink), var(--green));
+    }
+    .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--body);
+      border: 1.5px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-links a.active,
+    .nav-links a:hover {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+    .hero {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(245, 128, 157, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--red-soft);
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: var(--ink);
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .meta { font-size: 13px; color: var(--muted); }
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(245, 128, 157, 0.05);
+    }
+    h2 {
+      color: var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    p { font-size: 14.5px; margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ol {
+      margin: 10px 0 12px 20px;
+      font-size: 14.5px;
+    }
+    ol li { margin-bottom: 8px; }
+    ul { list-style: none; margin: 8px 0 12px 4px; }
+    ul li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14.5px;
+      margin-bottom: 6px;
+    }
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--pink);
+      font-weight: 800;
+    }
+    .warning {
+      background: var(--red-soft);
+      border: 1.5px solid #fca5a5;
+      color: #7f1d1d;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+    .mail-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--ink);
+      color: #ffffff !important;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 20px;
+      border-radius: 999px;
+    }
+    .mail-btn:hover { background: var(--pink-dark); }
+    a { color: var(--pink-dark); }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar" aria-label="Navigasi dokumen Belyou">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span>Belyou</span>
+      </a>
+      <div class="nav-links">
+        <a href="privacy-policy.html">Kebijakan Privasi</a>
+        <a href="delete-account.html" class="active">Hapus Akun</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <span class="badge">Penghapusan Akun &amp; Data · com.belyou.app</span>
+      <h1>Cara Menghapus Akun Belyou</h1>
+      <p class="meta">Panduan resmi penghapusan akun dan data pribadi secara permanen untuk aplikasi <strong>Belyou</strong>.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Cara 1: Hapus Akun Langsung di Dalam Aplikasi (Instan)</h2>
+        <p>Anda dapat menghapus akun beserta seluruh data pribadi Anda secara langsung dan instan melalui aplikasi Belyou:</p>
+        <ol>
+          <li>Buka aplikasi <strong>Belyou</strong> dan pastikan Anda sudah masuk ke akun yang ingin dihapus.</li>
+          <li>Buka tab <strong>Profil</strong> di menu navigasi bawah.</li>
+          <li>Gulir ke bagian bawah lalu tekan tombol <strong>Hapus Akun</strong>.</li>
+          <li>Lakukan verifikasi identitas (masukkan kata sandi untuk akun email, atau pilih akun Google untuk akun Google Sign-In).</li>
+          <li>Konfirmasi penghapusan. Akun dan seluruh data Anda akan dihapus secara permanen saat itu juga.</li>
+        </ol>
+        <div class="warning">
+          <strong>Perhatian:</strong> Penghapusan akun bersifat permanen dan tidak dapat dibatalkan. Setelah akun dihapus, data Lemari Digital dan riwayat Patch Test Anda tidak dapat dipulihkan kembali.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Cara 2: Ajukan Penghapusan Akun Melalui Email (Tanpa Membuka Aplikasi)</h2>
+        <p>Jika Anda sudah menghapus aplikasi Belyou dari perangkat atau mengalami kendala saat masuk ke akun, Anda dapat mengajukan permintaan penghapusan akun melalui email resmi kami:</p>
+        <ul>
+          <li><strong>Email Tujuan:</strong> <a href="mailto:belyouofficial@gmail.com">belyouofficial@gmail.com</a></li>
+          <li><strong>Subjek Email:</strong> <code>Permintaan Hapus Akun Belyou</code></li>
+          <li><strong>Isi Email:</strong> Kirimkan dari alamat email yang terdaftar di akun Belyou Anda dengan menyertakan nama lengkap / username akun untuk verifikasi kepemilikan.</li>
+        </ul>
+        <p>Permintaan penghapusan melalui email akan diverifikasi dan diproses paling lambat dalam <strong>7 hari kerja</strong>.</p>
+        <a class="mail-btn" href="mailto:belyouofficial@gmail.com?subject=Permintaan%20Hapus%20Akun%20Belyou&body=Halo%20Tim%20Belyou%2C%0A%0ASaya%20ingin%20mengajukan%20penghapusan%20permanen%20akun%20dan%20seluruh%20data%20pribadi%20saya%20di%20aplikasi%20Belyou.%0A%0AEmail%20terdaftar%3A%20%0ANama%20lengkap%3A%20%0A%0ATerima%20kasih.">
+          Kirim Permintaan via Email
+        </a>
+      </section>
+
+      <section class="card">
+        <h2>Data yang Dihapus Secara Permanen</h2>
+        <p>Saat penghapusan akun dijalankan, seluruh data berikut akan dihapus secara permanen dari server (Firebase Authentication &amp; Cloud Firestore) maupun penyimpanan lokal aplikasi:</p>
+        <ul>
+          <li><strong>Akun Autentikasi:</strong> Kredensial akun di Firebase Authentication (Email/Password atau tautan Google Sign-In).</li>
+          <li><strong>Data Profil Pengguna:</strong> Nama lengkap, username, alamat email, nomor telepon/WhatsApp, tanggal lahir, dan jenis kelamin.</li>
+          <li><strong>Data Lemari Digital:</strong> Seluruh daftar produk skincare/kosmetik, tanggal pembelian, tanggal dibuka, PAO, tanggal kedaluwarsa, dan catatan produk.</li>
+          <li><strong>Data Patch Test 48 Jam:</strong> Seluruh jadwal tes aktif, catatan check-in jam ke-24 &amp; ke-48, dan riwayat hasil uji reaksi kulit.</li>
+          <li><strong>Data EcoScan AI:</strong> Riwayat kuota pemindaian harian dan laporan koreksi hasil AI.</li>
+          <li><strong>Data Lokal Perangkat:</strong> Foto produk, foto reaksi patch test, foto profil lokal, serta preferensi notifikasi aplikasi.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Kebijakan Retensi Data</h2>
+        <p>Setelah proses penghapusan akun selesai, Belyou <strong>tidak menyimpan salinan data pribadi Anda</strong> di server aplikasi. Data hanya dapat dipertahankan apabila diwajibkan secara hukum berdasarkan peraturan perundang-undangan yang berlaku.</p>
+        <p>Untuk informasi lebih lengkap mengenai pengelolaan data pribadi, silakan baca <a href="privacy-policy.html">Kebijakan Privasi Belyou</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Belyou &middot; <a href="privacy-policy.html">Kebijakan Privasi</a> &middot; <a href="delete-account.html">Hapus Akun</a>
+    </footer>
+  </div>
+</body>
+</html>
